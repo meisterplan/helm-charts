@@ -129,7 +129,7 @@ podConfiguration:
 # Setting serviceAccount.enabled to true will create a service account bound to the pods so that they can assume an IAM inside AWS automatically.
 # This allows the pod to easily gain access to AWS resources without distributing any access keys or secrets.
 # The role must be named `k8s-<envName>-<serviceName>` and needs a Trust Policy for the created service account.
-# (i.e. `TrustPolicy.forK8sServiceAccount()` in mp-aws-iam-terraform)
+# (i.e. `TrustPolicy.forK8sServiceAccount()` in mp-iam, folder aws/)
 serviceAccount:
   enabled: false
 awsAccountId: "" # enter the id as string, or it will be treated as a float
